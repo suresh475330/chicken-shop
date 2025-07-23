@@ -9,6 +9,15 @@ const Hero = () => {
 
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      {/* Logo in top left */}
+      <div className="absolute top-6 left-6 z-20">
+        <img 
+          src="/lovable-uploads/b0fb6b2d-7a17-4537-af07-9b64eeff8445.png" 
+          alt="Golden Chicken Shop Logo" 
+          className="w-20 h-20 md:w-24 md:h-24 object-contain hover:scale-105 transition-transform duration-300"
+        />
+      </div>
+
       {/* Background Image */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
