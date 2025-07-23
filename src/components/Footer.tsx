@@ -11,7 +11,7 @@ const Footer = () => {
         <div className="grid md:grid-cols-3 gap-8">
           {/* Business Info */}
           <div>
-            <h3 className="text-2xl font-bold mb-4 text-warm-yellow">Fresh Chicken Shop</h3>
+            <h3 className="text-2xl font-bold mb-4 text-warm-yellow">Golden Chicken Shop</h3>
             <p className="text-white/80 mb-4 leading-relaxed">
               Your trusted source for premium fresh chicken for over 15 years. 
               Quality, freshness, and customer satisfaction are our top priorities.
@@ -92,11 +92,11 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-white/20 mt-8 pt-8 text-center">
           <p className="text-white/60">
-            © 2024 Fresh Chicken Shop. All rights reserved. | 
-            <span className="text-warm-yellow"> Serving fresh chicken with love since 2009</span>
+            © 2024 Golden Chicken Shop. All rights reserved. | 
+            <span className="text-warm-yellow"> Serving golden quality chicken with love since 2009</span>
           </p>
           <p className="text-sm text-white/40 mt-2">
-            SEO Keywords: Fresh chicken shop, broiler chicken, country chicken, buy chicken near me, local chicken delivery
+            SEO Keywords: Golden chicken shop, fresh chicken shop, broiler chicken, country chicken, buy chicken near me, local chicken delivery
           </p>
         </div>
       </div>

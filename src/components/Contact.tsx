@@ -53,7 +53,7 @@ const Contact = () => {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="font-semibold mb-2">Fresh Chicken Shop</p>
+                <p className="font-semibold mb-2">Golden Chicken Shop</p>
                 <p className="text-muted-foreground mb-4">
                   123 Market Street, Downtown Area<br />
                   Your City, State 12345

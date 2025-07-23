@@ -61,14 +61,14 @@ const About = () => {
           <div className="space-y-8">
             <div>
               <h2 className="text-4xl md:text-5xl font-bold text-earth-brown mb-6">
-                About Our 
-                <span className="text-warm-orange"> Fresh Chicken Shop</span>
+                About Golden
+                <span className="text-warm-orange"> Chicken Shop</span>
               </h2>
               
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                For over 15 years, we've been your trusted neighborhood chicken shop, 
-                committed to providing the freshest, highest-quality chicken to families 
-                in our community. Our chickens are sourced directly from local farms, 
+                For over 15 years, Golden Chicken Shop has been your trusted neighborhood 
+                chicken supplier, committed to providing the freshest, highest-quality chicken 
+                to families in our community. Our chickens are sourced directly from local farms, 
                 ensuring you get the best taste and nutrition for your family.
               </p>
               
