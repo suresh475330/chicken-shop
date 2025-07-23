@@ -1,6 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Shield, Clock, Heart, Award } from "lucide-react";
-import shopImage from "@/assets/shop-interior.jpg";
+// Using the real shop interior image
 
 const About = () => {
   const values = [
@@ -34,8 +34,8 @@ const About = () => {
           <div className="relative">
             <div className="relative overflow-hidden rounded-2xl shadow-2xl">
               <img 
-                src={shopImage} 
-                alt="Our fresh chicken shop interior"
+                src="/lovable-uploads/3fff7b7d-748f-4cb7-bbc9-d43fe70e2ddd.png" 
+                alt="Inside Golden Chicken Shop - customers shopping for fresh chicken"
                 className="w-full h-96 object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-earth-brown/30 to-transparent"></div>
