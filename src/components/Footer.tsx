@@ -2,7 +2,7 @@ import { Phone, MapPin, Clock } from "lucide-react";
 
 const Footer = () => {
   const handleCallNow = () => {
-    window.location.href = "tel:+1234567890";
+    window.location.href = "tel:08122515277";
   };
 
   return (
@@ -33,7 +33,7 @@ const Footer = () => {
                     onClick={handleCallNow}
                     className="text-white hover:text-warm-yellow transition-colors font-semibold"
                   >
-                    +1 (234) 567-8900
+                    08122 515277
                   </button>
                   <p className="text-sm text-white/60">Call for instant ordering</p>
                 </div>
@@ -42,16 +42,23 @@ const Footer = () => {
               <div className="flex items-center">
                 <MapPin className="h-5 w-5 text-warm-orange mr-3" />
                 <div>
-                  <p className="text-white">123 Market Street, Downtown</p>
-                  <p className="text-sm text-white/60">Your City, State 12345</p>
+                  <p className="text-white">
+                    37, 15th Cross St, Venkateshwara Nagar,
+                  </p>
+                  <p className="text-white">
+                    Meenakshi Nagar, Ramapuram,
+                  </p>
+                  <p className="text-sm text-white/60">
+                    Chennai, Tamil Nadu 600089
+                  </p>
                 </div>
               </div>
               
               <div className="flex items-center">
                 <Clock className="h-5 w-5 text-warm-orange mr-3" />
                 <div>
-                  <p className="text-white">7 AM - 8 PM (Mon-Sat)</p>
-                  <p className="text-sm text-white/60">8 AM - 6 PM (Sunday)</p>
+                  <p className="text-white">6:00 AM – 10:00 PM (Mon–Sun)</p>
+                  <p className="text-sm text-white/60">* Hours may differ on public holidays</p>
                 </div>
               </div>
             </div>

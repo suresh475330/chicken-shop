@@ -4,7 +4,7 @@ import heroImage from "@/assets/hero-chickens.jpg";
 
 const Hero = () => {
   const handleCallNow = () => {
-    window.location.href = "tel:+1234567890";
+    window.location.href = "tel:+918122515277";
   };
 
   return (
@@ -53,7 +53,7 @@ const Hero = () => {
             <Button 
               variant="outline" 
               size="lg"
-              className="text-lg px-8 py-4 border-white text-white hover:bg-white hover:text-earth-brown"
+              className="text-lg px-8 py-4 border-white text-earth-brown hover:bg-white"
             >
               <MapPin className="mr-2 h-5 w-5" />
               Find Our Location
@@ -63,15 +63,15 @@ const Hero = () => {
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center text-cream">
             <div className="flex items-center">
               <span className="text-warm-yellow font-semibold mr-2">📞</span>
-              <span>+1 (234) 567-8900</span>
+              <span>08122 515277</span>
             </div>
             <div className="flex items-center">
               <span className="text-warm-yellow font-semibold mr-2">🕒</span>
-              <span>Open: 7 AM - 8 PM Daily</span>
+              <span>Open: 6:00 AM – 10:00 PM (Mon–Sun)</span>
             </div>
             <div className="flex items-center">
               <span className="text-warm-yellow font-semibold mr-2">🚚</span>
-              <span>Same Day Delivery</span>
+              <span>With In 10 minutes Delivery</span>
             </div>
           </div>
         </div>

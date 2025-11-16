@@ -6,15 +6,15 @@ import countryImage from "@/assets/country-chicken.jpg";
 
 const ChickenTypes = () => {
   const handleCallNow = () => {
-    window.location.href = "tel:+1234567890";
+    window.location.href = "tel:+918122515277";
   };
 
   const chickenTypes = [
     {
       name: "Premium Broiler Chicken",
       image: broilerImage,
-      price: "₹180",
-      originalPrice: "₹220",
+      price: "₹120",
+      originalPrice: "₹200",
       features: ["Tender & juicy", "Farm fresh", "Cleaned & dressed", "Same day delivery"],
       rating: 4.8,
       popular: true
@@ -22,8 +22,8 @@ const ChickenTypes = () => {
     {
       name: "Country Chicken",
       image: countryImage,
-      price: "₹380",
-      originalPrice: "₹420",
+      price: "₹200",
+      originalPrice: "₹320",
       features: ["Free-range", "Natural taste", "High protein", "Organic feed"],
       rating: 4.9,
       popular: false
@@ -120,7 +120,7 @@ const ChickenTypes = () => {
         
         <div className="text-center mt-12">
           <p className="text-muted-foreground mb-4">
-            All prices are per kilogram. Free delivery on orders above ₹500
+            All prices are per kilogram. Free delivery on orders above 2 KG
           </p>
           <Button 
             onClick={handleCallNow}
@@ -129,7 +129,7 @@ const ChickenTypes = () => {
             className="text-lg px-8 py-4"
           >
             <Phone className="mr-2 h-5 w-5" />
-            Call +1 (234) 567-8900 to Order Now
+            Call 8122515277
           </Button>
         </div>
       </div>
